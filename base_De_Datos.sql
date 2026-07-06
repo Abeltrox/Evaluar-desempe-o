@@ -57,6 +57,6 @@ INSERT INTO notas (estudiante_id, asignatura, nota) VALUES
 (3, 'Matemáticas', 4.5),
 (3, 'Física', 4.8);     
 
-SELECT id, estudiante_id, ClasificarDesempeño(id, estudiante_id)  AS clasificacion
+SELECT estudiante_id, ClasificarDesempeño(estudiante_id)  AS clasificacion
 FROM notas
 GROUP BY estudiante_id;
